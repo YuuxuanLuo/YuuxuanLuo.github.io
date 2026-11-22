@@ -10,6 +10,22 @@
  *
 */
 
+@font-face {
+    font-family: "Literata";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("../fonts/literata-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Literata";
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("../fonts/literata-latin-italic.woff2") format("woff2");
+}
+
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
 @import "mixins";
@@ -47,7 +63,7 @@
     flex-direction: row;
     flex-wrap: wrap;
     border-bottom: 1px #efefef solid;
-    padding: 2em 0 2em 0;
+    padding: 1.35em 0;
     
 
     .paper-box-image{
@@ -101,6 +117,14 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+.about-highlight {
+    font-weight: 400;
+    text-decoration-line: underline;
+    text-decoration-color: #9ec5e8;
+    text-decoration-thickness: .1em;
+    text-underline-offset: .18em;
+}
+
 .venue-badge {
     position: absolute;
     top: .85rem;
@@ -109,7 +133,7 @@ h1:before, .anchor:before {
     align-items: stretch;
     overflow: hidden;
     color: white;
-    font-family: $global-font-family;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
     font-style: italic;
     font-weight: 700;
     line-height: 1;
@@ -120,6 +144,7 @@ h1:before, .anchor:before {
     strong {
         display: inline-block;
         padding: .48rem .66rem;
+        font-weight: 700;
     }
 
     span {
@@ -130,7 +155,7 @@ h1:before, .anchor:before {
 
     strong {
         background: #b3261e;
-        font-size: .82rem;
+        font-size: .94rem;
         font-style: italic;
         letter-spacing: 0;
         text-transform: none;
@@ -147,10 +172,11 @@ h1:before, .anchor:before {
 .paper-title {
     margin-bottom: .45em;
     color: #1f2937;
-    font-family: $sans-serif;
-    font-size: 1.08em;
-    font-weight: 700;
-    line-height: 1.35;
+    font-family: $header-font-family;
+    font-size: 1.14em;
+    font-weight: 650;
+    letter-spacing: -.005em;
+    line-height: 1.32;
 }
 
 .paper-authors {

@@ -18,21 +18,21 @@ redirect_from:
 # 💙 About Me
 <span class='anchor' id='about-me'></span>
 
-I am a third-year undergraduate student at **Zhejiang University**, majoring in **Computer Science and Technology**. I am also a member of the Mixed Class within **Chu Kochen Honors College (CKC)**.
+I am a fourth-year undergraduate student at <span class="about-highlight">Zhejiang University</span>, majoring in Computer Science and Technology. I am also a member of the Mixed Class within <span class="about-highlight">Chu Kochen Honors College (CKC)</span>.
 
-My research interests primarily lie in the fields of **Multimodal Models** and **Generative AI**.
+My research interests primarily lie in <span class="about-highlight">Video Understanding and Generation</span>.
 
-Currently, I am fortunate to be advised by [Prof. Xi Li](https://person.zju.edu.cn/en/xilics) at Zhejiang University, where I worked on **Video Editing Models** by exploring **Generative AI** and the **controllability of visual content**.
+Currently, I am fortunate to be collaborating with [Prof. Wei-Chiu Ma](https://www.cs.cornell.edu/~weichiu/) at Cornell University, where I am exploring <span class="about-highlight">Controllable Video Generation</span>, with a focus on enabling more precise and flexible control over dynamic visual content.
 
-Additionally, I am conducting research under the supervision of [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html) at Westlake University. My work here focuses on **Video Detection**, aiming to improve the robustness and accuracy of visual perception in dynamic scenes.
+Previously, I conducted research under the supervision of [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html) at Westlake University. My work focused on <span class="about-highlight">Video Detection</span>, aiming to improve the robustness and accuracy of visual perception in dynamic scenes.
 
 I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions regarding potential collaborations or mentorship in the fields of Multimodal Learning and Foundation Models.
 
-📧 My email is **yuxuanluo1117 [at] gmail.com**
+📧 My email is <span class="about-highlight">yuxuanluo1117 [at] gmail.com</span>
 
 
 
-# 📝 Publications 
+# Publications
 
 <div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="venue-badge"><span>ICML 2026</span><strong>Oral</strong></div><img src='images/image_gfg.png' alt="Geometric Flow Grounding" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -50,16 +50,16 @@ I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions
 </div>
 </div>
 
-# 💻 Research Experience
+# Research Experience
 <div class='paper-box'>
-  <div class='paper-box-image' style="max-width: 100px !important; min-width: 100px !important;"><div><img src='images/zju_logo.png' alt="ZJU" style="width: 80px !important; height: 80px !important; box-shadow: none !important;"></div></div>
+  <div class='paper-box-image' style="max-width: 100px !important; min-width: 100px !important;"><div><img src='images/cornell_logo.svg' alt="Cornell University" style="width: 80px !important; height: 80px !important; box-shadow: none !important;"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Research Intern @ Zhejiang University**
+**Research Intern @ Cornell University**
 
-**2025.12 - Present**
+2026.7 - Present
 
-**Advisor: [Prof. Xi Li](https://person.zju.edu.cn/en/xilics)**
+Advisor: [Prof. Wei-Chiu Ma](https://www.cs.cornell.edu/~weichiu/)
 </div>
 </div>
 
@@ -69,9 +69,9 @@ I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions
 
 **Remote Research Intern @ Westlake University**
 
-**2025.10 - Present**
+2025.10 - 2026.9
 
-**Advisor: [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html)**
+Advisor: [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html)
 </div>
 </div>
 
@@ -81,17 +81,18 @@ I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions
 
 **Research Intern @ Zhejiang University**
 
-**2024.12 - 2025.7**
+2024.12 - 2025.7
 
-**Advisor: [Prof. Weitao You](https://person.zju.edu.cn/en/ywt)**
+Advisor: [Prof. Weitao You](https://person.zju.edu.cn/en/ywt)
 </div>
 </div>
 
-# 🎖 Honors and Awards
+# Honors and Awards
+- *2026.10* **National Scholarship**, awarded to the top 0.2% of undergraduate students.
 - *2025.11* **First Prize** (Top 0.03%), 2025 China Collegiate Computing Contest (HCI Innovation Track), co-developed with [Ruiqi Yang](https://ruiqiyang77.github.io/) and Zhuochen Liu under the guidance of Prof. Wei Xiang.
 - *2025.10* **First-Class Scholarship**, Zhejiang University. 
 - *2024.10* **First-Class Scholarship**, Zhejiang University.
 
-# 📖 Educations
+# Educations
 - *2023.09 - Present*, B.Eng. Candidate in Computer Science and Technology, Zhejiang University. (Chu Kochen Honors College, Mixed Class)
 - *2020.09 - 2023.06*, High School, Hangzhou No. 2 High School of Zhejiang Province. 

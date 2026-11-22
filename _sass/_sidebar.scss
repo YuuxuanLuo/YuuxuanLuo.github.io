@@ -132,8 +132,10 @@
   @include breakpoint($medium) {
     font-size: $type-size-3;
   }
-  font-family: $sans-serif;
+  font-family: $header-font-family;
   font-size: $type-size-4;
+  font-weight: 650;
+  letter-spacing: -0.01em;
 }
 
 .author__bio {
