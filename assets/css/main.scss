@@ -153,6 +153,10 @@
 
     .research-experience .paper-box-text {
         font-size: .94rem;
+
+        > p:first-child > strong {
+            font-size: 1.08em;
+        }
     }
 }
 
