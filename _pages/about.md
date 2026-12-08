@@ -22,9 +22,11 @@ I am a fourth-year undergraduate student at <span class="about-highlight">Zhejia
 
 My research interests primarily lie in <span class="about-highlight">Video Understanding and Generation</span>.
 
-Currently, I am fortunate to be collaborating with [Prof. Wei-Chiu Ma](https://www.cs.cornell.edu/~weichiu/) at Cornell University, where I am exploring <span class="about-highlight">Controllable Video Generation</span>, with a focus on enabling more precise and flexible control over dynamic visual content.
+Currently, I am fortunate to be collaborating with <a class="advisor-link" href="https://www.cs.cornell.edu/~weichiu/">Prof. Wei-Chiu Ma</a> at Cornell University, where I am exploring <span class="about-highlight">Controllable Video Generation</span>, with a focus on enabling more precise and flexible control over dynamic visual content.
 
-Previously, I conducted research under the supervision of [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html) at Westlake University. My work focused on <span class="about-highlight">Video Detection</span>, aiming to improve the robustness and accuracy of visual perception in dynamic scenes.
+{% comment %}
+Previously, I conducted research under the supervision of [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html) at Westlake University and [Prof. Zhen Lei](https://people.ucas.ac.cn/~zlei?language=en) at the Institute of Automation, Chinese Academy of Sciences (CASIA). My work focused on <span class="about-highlight">Video Detection</span>, aiming to improve the robustness and accuracy of visual perception in dynamic scenes.
+{% endcomment %}
 
 I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions regarding potential collaborations or mentorship in the fields of Multimodal Learning and Foundation Models.
 
@@ -51,7 +53,7 @@ I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions
 </div>
 
 # Research Experience
-<div class='paper-box'>
+<div class='paper-box research-experience'>
   <div class='paper-box-image' style="max-width: 100px !important; min-width: 100px !important;"><div><img src='images/cornell_logo.svg' alt="Cornell University" style="width: 80px !important; height: 80px !important; box-shadow: none !important;"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -59,23 +61,28 @@ I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions
 
 2026.7 - Present
 
-Advisor: [Prof. Wei-Chiu Ma](https://www.cs.cornell.edu/~weichiu/)
+Advisor: <a class="advisor-link" href="https://www.cs.cornell.edu/~weichiu/">Prof. Wei-Chiu Ma</a>
 </div>
 </div>
 
-<div class='paper-box'>
-  <div class='paper-box-image' style="max-width: 100px !important; min-width: 100px !important;"><div><img src='images/westlake_logo.png' alt="Westlake" style="width: 80px !important; height: 80px !important; box-shadow: none !important;"></div></div>
+<div class='paper-box research-experience'>
+  <div class="paper-box-image paper-box-image--stacked">
+    <div class="research-logo-stack">
+      <img class="research-logo-stack__front" src="images/westlake_logo.png" alt="Westlake University">
+      <img class="research-logo-stack__back" src="images/casia_logo.jpg" alt="Institute of Automation, Chinese Academy of Sciences">
+    </div>
+  </div>
 <div class='paper-box-text' markdown="1">
 
-**Remote Research Intern @ Westlake University**
+**Remote Research Intern @ Westlake University & CASIA**
 
 2025.10 - 2026.9
 
-Advisor: [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html)
+Advisors: <a class="advisor-link" href="https://en.westlake.edu.cn/faculty/stan-zq-li.html">Prof. Stan Z. Li</a> &amp; <a class="advisor-link" href="https://people.ucas.ac.cn/~zlei?language=en">Prof. Zhen Lei</a>
 </div>
 </div>
 
-<div class='paper-box'>
+<div class='paper-box research-experience'>
   <div class='paper-box-image' style="max-width: 100px !important; min-width: 100px !important;"><div><img src='images/zju_logo.png' alt="ZJU" style="width: 80px !important; height: 80px !important; box-shadow: none !important;"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -83,7 +90,7 @@ Advisor: [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html)
 
 2024.12 - 2025.7
 
-Advisor: [Prof. Weitao You](https://person.zju.edu.cn/en/ywt)
+Advisor: <a class="advisor-link" href="https://person.zju.edu.cn/en/ywt">Prof. Weitao You</a>
 </div>
 </div>
 
