@@ -148,14 +148,26 @@
     > ul,
     > ol,
     .paper-box-text {
-        font-size: .88rem;
+        font-size: .91rem;
     }
 
     .research-experience .paper-box-text {
-        font-size: .94rem;
+        font-size: .97rem;
 
         > p:first-child > strong {
             font-size: 1.08em;
+        }
+    }
+
+    @include breakpoint($medium) {
+        > .about-paragraph {
+            text-align: justify;
+        }
+
+        .research-experience .paper-box-text {
+            flex: 1;
+            min-width: 0;
+            max-width: none;
         }
     }
 }

@@ -19,16 +19,20 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 I am a fourth-year undergraduate student at <span class="about-highlight">Zhejiang University</span>, majoring in Computer Science and Technology. I am also a member of the Mixed Class within <span class="about-highlight">Chu Kochen Honors College (CKC)</span>.
+{: .about-paragraph}
 
 My research interests primarily lie in <span class="about-highlight">Video Understanding and Generation</span>.
+{: .about-paragraph}
 
 Currently, I am fortunate to be collaborating with <a class="advisor-link" href="https://www.cs.cornell.edu/~weichiu/">Prof. Wei-Chiu Ma</a> at Cornell University, where I am exploring <span class="about-highlight">Controllable Video Generation</span>, with a focus on enabling more precise and flexible control over dynamic visual content.
+{: .about-paragraph}
 
 {% comment %}
 Previously, I conducted research under the supervision of [Prof. Stan Z. Li](https://en.westlake.edu.cn/faculty/stan-zq-li.html) at Westlake University and [Prof. Zhen Lei](https://people.ucas.ac.cn/~zlei?language=en) at the Institute of Automation, Chinese Academy of Sciences (CASIA). My work focused on <span class="about-highlight">Video Detection</span>, aiming to improve the robustness and accuracy of visual perception in dynamic scenes.
 {% endcomment %}
 
 I am **actively seeking PhD opportunities for Fall 2027**. I welcome discussions regarding potential collaborations or mentorship in the fields of Multimodal Learning and Foundation Models.
+{: .about-paragraph}
 
 📧 My email is <span class="about-highlight">yuxuanluo1117 [at] gmail.com</span>
 
